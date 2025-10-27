@@ -1,0 +1,32 @@
+# 4. Create the final, clean .gitignore file (Ensure model directories are ignored)
+cat > .gitignore << EOL
+# --- System and IDE Files ---
+.DS_Store
+.vscode/
+# --- Python Artifacts ---
+__pycache__/
+*.pyc
+venv/
+# --- Generated Output and Data ---
+data/*.csv
+figures/*.png
+figures/*.pdf
+*.png
+*.pdf
+# --- Large Model/Dependency Directories (CRUCIAL) ---
+distilbert-base-uncased-finetuned-sst-2-english/
+emotion-english-distilroberta-base/
+requirements.txt
+EOL
+
+# 5. Stage ALL files, including the new .gitignore
+git add .
+
+# 6. Create the initial commit (This creates the local 'main' branch)
+git commit -m "Initial commit: Clean project structure, code, documentation, and robust .gitignore."
+
+# 7. Set the remote URL (Do this ONLY ONCE)
+git remote add origin https://github.com/iskb-official/EmotionAI.git
+
+# 8. Set the branch name to 'main'
+git branch -M main
