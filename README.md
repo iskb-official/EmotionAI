@@ -35,4 +35,4 @@ The synthetic dataset employs a template-based generation methodology across 7 e
 
 ## Citation
 
-Not available yet.
+Hasan, M.S., Ahmed, A., Jabe, M.M.N. et al. Harnessing blockchain for emotion identification: A novel edge-compatible privacy-preserving framework. J. King Saud Univ. Comput. Inf. Sci. 38, 392 (2026). https://doi.org/10.1007/s44443-026-00560-6
